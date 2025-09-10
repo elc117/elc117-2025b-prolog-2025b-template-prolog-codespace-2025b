@@ -1,0 +1,11 @@
+{
+    "name": "SWI-Prolog Development Environment",
+    "dockerFile": "Dockerfile",
+    "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "editor.formatOnSave": true
+    },
+    "extensions": [
+        "arthurwang.vsc-prolog"
+    ]
+}
